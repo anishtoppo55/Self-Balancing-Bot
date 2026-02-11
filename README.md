@@ -13,13 +13,37 @@ This project implements a two-wheeled self-balancing robot that maintains its ve
 - **Variable speed control** with 6 adjustable speed levels
 - **Smooth servo movements** for reliable object handling
 
+## 📸 Robot Showcase
+
+### Photos
+
+<div align="center">
+  <img src="images/image1.jpeg" alt="Self-Balancing Robot - View 1" width="400"/>
+  <img src="images/image2.jpeg" alt="Self-Balancing Robot - View 2" width="400"/>
+  <img src="images/Image3.jpeg" alt="Self-Balancing Robot - View 3" width="400"/>
+</div>
+
+### Circuit Diagram
+
+<div align="center">
+  <img src="images/circuit_design.jpeg" alt="Circuit Diagram" width="600"/>
+</div>
+
+### Demo Video
+
+> 🎥 **Demo Video:** [Watch the robot in action!](YOUR_VIDEO_LINK_HERE)
+>
+> Replace `YOUR_VIDEO_LINK_HERE` with your YouTube, Google Drive, or any video hosting link.
+
+---
+
 ## 🔧 Hardware Components
 
 | Component | Specification |
 |-----------|--------------|
 | **Microcontroller** | Arduino Uno/Nano/Mega compatible |
 | **IMU Sensor** | MPU6050 (6-axis gyroscope + accelerometer) |
-| **Motors** | 2x DC motors with quadrature encoders (720 PPR) |
+| **Motors** | N20 gear motor |
 | **Motor Driver** | L298N H-Bridge or similar dual motor driver |
 | **Servos** | 2x SG90 or similar hobby servos |
 | **Communication** | HC-05 or HC-06 Bluetooth module |
