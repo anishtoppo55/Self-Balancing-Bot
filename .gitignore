@@ -1,0 +1,38 @@
+# Arduino build files
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.map
+*.sym
+
+# Compiled Object files
+*.o
+*.obj
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+.settings/
+.project
+.cproject
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
