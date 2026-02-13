@@ -31,9 +31,7 @@ This project implements a two-wheeled self-balancing robot that maintains its ve
 
 ### Demo Video
 
-> 🎥 **Demo Video:** [Watch the robot in action!](YOUR_VIDEO_LINK_HERE)
->
-> Replace `YOUR_VIDEO_LINK_HERE` with your YouTube, Google Drive, or any video hosting link.
+> 🎥 **Demo Video:** [Watch the robot in action!](https://www.youtube.com/watch?v=xjaIHFBF0o4)
 
 ---
 
